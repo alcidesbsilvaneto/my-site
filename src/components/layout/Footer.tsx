@@ -7,7 +7,7 @@ export function Footer() {
         </span>
         <div className="flex items-center gap-5">
           <a
-            href="https://github.com"
+            href="https://github.com/alcidesbsilvaneto"
             target="_blank"
             rel="noopener noreferrer"
             className="text-dracula-comment/60 hover:text-dracula-cyan transition-colors text-xs font-mono"
@@ -15,7 +15,7 @@ export function Footer() {
             GitHub
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/alcides-bezerra-9b8111197/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-dracula-comment/60 hover:text-dracula-cyan transition-colors text-xs font-mono"

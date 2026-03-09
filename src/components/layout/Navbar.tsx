@@ -15,9 +15,9 @@ export function Navbar() {
       <nav className="max-w-5xl mx-auto px-6 h-14 flex items-center justify-between">
         <NavLink
           to="/"
-          className="font-mono text-sm text-dracula-fg/70 hover:text-dracula-fg transition-colors"
+          className="font-mono text-sm text-dracula-fg/70 hover:text-dracula-fg transition-colors group"
         >
-          <span className="text-dracula-purple">~/</span>alcides
+          <span className="text-dracula-purple group-hover:text-dracula-pink transition-colors">~/</span>alcides
         </NavLink>
 
         {/* Desktop */}
