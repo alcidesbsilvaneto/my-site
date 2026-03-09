@@ -1,66 +1,107 @@
 import type { Project } from '../types';
 
 export const projects: Project[] = [
+  // ── Professional work ──────────────────────────────────────────────────────
   {
-    id: '1',
-    title: 'base-langgraph',
-    description: 'A base template for building AI agents with LangGraph. Designed to be a clean starting point for multi-step, stateful agent workflows in Node.js.',
-    tech: ['Node.js', 'TypeScript', 'LangGraph', 'LangChain', 'AI'],
-    repo: 'https://github.com/alcidesbsilvaneto/base-langgraph',
+    id: 'inv-1',
+    title: 'BundlePush API',
+    description:
+      'OTA (Over-the-Air) update service for the Involves Stage React Native app. Built from POC to production — handles bundle distribution, versioning, download endpoints, and K8s deployment. Enables the mobile team to ship JS updates without going through app store reviews.',
+    tech: ['Node.js', 'TypeScript', 'Kubernetes', 'EKS', 'REST API'],
+    company: 'Involves',
+    category: 'work',
     status: 'live',
     year: 2025,
   },
   {
-    id: '2',
-    title: 'react-native-pagination-dots',
-    description: 'A lightweight, customizable React Native pagination dots component. Published as an open-source MIT package for use in onboarding and carousel flows.',
-    tech: ['React Native', 'TypeScript'],
-    repo: 'https://github.com/alcidesbsilvaneto/react-native-pagination-dots',
+    id: 'inv-2',
+    title: 'Stage Mobile (React Native)',
+    description:
+      'Hybrid field promoter app used daily by thousands of trade marketing professionals. Part of the Mobile Core team — responsible for release management (v0.5.x series), architecture migration, test coverage, CI/CD pipelines, and Android/iOS native integrations.',
+    tech: ['React Native', 'TypeScript', 'Jest', 'Buildkite', 'Android', 'iOS'],
+    company: 'Involves',
+    category: 'work',
     status: 'live',
     year: 2025,
   },
   {
-    id: '3',
-    title: 'react-native-tailwind-bootstrap',
-    description: 'An opinionated React Native project bootstrap with Tailwind CSS pre-configured. Cuts out the setup boilerplate so you can start building faster.',
-    tech: ['React Native', 'TypeScript', 'TailwindCSS'],
-    repo: 'https://github.com/alcidesbsilvaneto/react-native-tailwind-bootstrap',
+    id: 'inv-3',
+    title: 'Agile Promoter Android',
+    description:
+      'Native Android shell for the Involves Stage app. Manages React Native bundle upgrades, custom APK builds per client, GPS data collection improvements, and release automation via Buildkite.',
+    tech: ['Kotlin', 'Android', 'React Native', 'Buildkite'],
+    company: 'Involves',
+    category: 'work',
     status: 'live',
-    year: 2024,
+    year: 2025,
   },
   {
-    id: '4',
-    title: 'nvim-whatsapp',
-    description: 'A Neovim plugin that lets you send and receive WhatsApp messages without leaving your editor. Because why not.',
-    tech: ['Lua', 'Neovim', 'WhatsApp API'],
-    repo: 'https://github.com/alcidesbsilvaneto/nvim-whatsapp',
-    status: 'live',
-    year: 2024,
-  },
-  {
-    id: '5',
-    title: 'softify-api',
-    description: 'A Spotify-inspired REST API built with TypeScript. Features music streaming metadata, playlists, and user management — built as a deep dive into API design patterns.',
-    tech: ['Node.js', 'TypeScript', 'REST API'],
-    repo: 'https://github.com/alcidesbsilvaneto/softify-api',
-    status: 'archived',
-    year: 2023,
-  },
-  {
-    id: '6',
-    title: 'vmfood-api',
-    description: 'A food ordering API built for VendaModa. Handles menus, orders, and delivery flows — one of my earlier full TypeScript backend projects.',
-    tech: ['Node.js', 'TypeScript', 'REST API'],
-    repo: 'https://github.com/alcidesbsilvaneto/vmfood-api',
+    id: 'vm-1',
+    title: 'Vende Moda Platform',
+    description:
+      'Full-stack fashion e-commerce platform serving independent retailers. Led architecture decisions as CTO — catalog management, order processing, seller dashboards, and payment integrations.',
+    tech: ['Node.js', 'TypeScript', 'React', 'PostgreSQL', 'Redis'],
+    company: 'Vende Moda',
+    category: 'work',
     status: 'archived',
     year: 2021,
   },
+
+  // ── Open source ────────────────────────────────────────────────────────────
   {
-    id: '7',
+    id: 'os-1',
+    title: 'base-langgraph',
+    description:
+      'A clean starting point for building stateful AI agents with LangGraph in Node.js. Removes the setup overhead so you can focus on the agent logic.',
+    tech: ['Node.js', 'TypeScript', 'LangGraph', 'LangChain'],
+    repo: 'https://github.com/alcidesbsilvaneto/base-langgraph',
+    category: 'open-source',
+    status: 'live',
+    year: 2025,
+  },
+  {
+    id: 'os-2',
+    title: 'react-native-pagination-dots',
+    description:
+      'A lightweight, customizable pagination dots component for React Native. Published as an MIT package for onboarding and carousel flows.',
+    tech: ['React Native', 'TypeScript'],
+    repo: 'https://github.com/alcidesbsilvaneto/react-native-pagination-dots',
+    category: 'open-source',
+    status: 'live',
+    year: 2025,
+  },
+  {
+    id: 'os-3',
+    title: 'nvim-whatsapp',
+    description:
+      'A Neovim plugin for sending and receiving WhatsApp messages without leaving the editor. Because why not.',
+    tech: ['Lua', 'Neovim'],
+    repo: 'https://github.com/alcidesbsilvaneto/nvim-whatsapp',
+    category: 'open-source',
+    status: 'live',
+    year: 2024,
+  },
+
+  // ── Personal ───────────────────────────────────────────────────────────────
+  {
+    id: 'p-1',
+    title: 'react-native-tailwind-bootstrap',
+    description:
+      'An opinionated React Native boilerplate with Tailwind CSS pre-configured. Cuts the setup boilerplate so you can start building faster.',
+    tech: ['React Native', 'TypeScript', 'TailwindCSS'],
+    repo: 'https://github.com/alcidesbsilvaneto/react-native-tailwind-bootstrap',
+    category: 'personal',
+    status: 'live',
+    year: 2024,
+  },
+  {
+    id: 'p-2',
     title: 'Personal Site',
-    description: 'This very site. Built to have a place to showcase work and track things I care about. React, Tailwind, Dracula theme.',
+    description:
+      'This very site. React, Tailwind, Dracula theme. A place for projects and things I care about.',
     tech: ['React', 'TypeScript', 'TailwindCSS', 'Vite'],
     repo: 'https://github.com/alcidesbsilvaneto',
+    category: 'personal',
     status: 'wip',
     year: 2025,
   },

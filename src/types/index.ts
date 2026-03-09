@@ -6,6 +6,8 @@ export interface Project {
   url?: string;
   repo?: string;
   status: 'live' | 'wip' | 'archived';
+  category: 'work' | 'personal' | 'open-source';
+  company?: string;
   year: number;
 }
 
