@@ -1,5 +1,9 @@
 import type { Movie, Series, Game } from '../types';
 
+const TMDB = 'https://image.tmdb.org/t/p/w300';
+const STEAM = (id: number) =>
+  `https://cdn.akamai.steamstatic.com/steam/apps/${id}/library_600x900.jpg`;
+
 export const movies: Movie[] = [
   {
     id: 'm1',
@@ -8,6 +12,7 @@ export const movies: Movie[] = [
     genre: ['Sci-Fi', 'Action'],
     rating: 10,
     status: 'watched',
+    poster: `${TMDB}/p96dm7sCMn4VYAStA6siNz30G1r.jpg`,
   },
   {
     id: 'm2',
@@ -16,22 +21,7 @@ export const movies: Movie[] = [
     genre: ['Sci-Fi', 'Thriller'],
     rating: 9,
     status: 'watched',
-  },
-  {
-    id: 'm3',
-    title: 'The Lighthouse',
-    year: 2019,
-    genre: ['Horror', 'Drama'],
-    rating: 8,
-    status: 'watched',
-  },
-  {
-    id: 'm4',
-    title: 'Annihilation',
-    year: 2018,
-    genre: ['Sci-Fi', 'Horror'],
-    rating: 9,
-    status: 'watched',
+    poster: `${TMDB}/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg`,
   },
   {
     id: 'm5',
@@ -40,30 +30,7 @@ export const movies: Movie[] = [
     genre: ['Thriller', 'Drama'],
     rating: 10,
     status: 'watched',
-  },
-  {
-    id: 'm6',
-    title: 'Blade Runner 2049',
-    year: 2017,
-    genre: ['Sci-Fi', 'Noir'],
-    rating: 9,
-    status: 'watched',
-  },
-  {
-    id: 'm7',
-    title: 'Everything Everywhere All at Once',
-    year: 2022,
-    genre: ['Sci-Fi', 'Comedy', 'Drama'],
-    rating: 10,
-    status: 'watched',
-  },
-  {
-    id: 'm8',
-    title: 'Past Lives',
-    year: 2023,
-    genre: ['Drama', 'Romance'],
-    rating: 9,
-    status: 'watched',
+    poster: `${TMDB}/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg`,
   },
   {
     id: 'm9',
@@ -72,6 +39,7 @@ export const movies: Movie[] = [
     genre: ['Sci-Fi', 'Epic'],
     rating: 9,
     status: 'watched',
+    poster: `${TMDB}/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg`,
   },
 ];
 
@@ -84,6 +52,7 @@ export const series: Series[] = [
     rating: 10,
     status: 'completed',
     seasons: 5,
+    poster: `${TMDB}/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg`,
   },
   {
     id: 's2',
@@ -93,6 +62,7 @@ export const series: Series[] = [
     rating: 9,
     status: 'completed',
     seasons: 7,
+    poster: `${TMDB}/kiy8BHtIHAslh81rvFcZ4wbNGdY.jpg`,
   },
   {
     id: 's3',
@@ -102,6 +72,7 @@ export const series: Series[] = [
     rating: 9,
     status: 'completed',
     seasons: 9,
+    poster: `${TMDB}/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg`,
   },
   {
     id: 's5',
@@ -111,6 +82,7 @@ export const series: Series[] = [
     rating: 10,
     status: 'watching',
     seasons: 2,
+    poster: `${TMDB}/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg`,
   },
   {
     id: 's7',
@@ -120,6 +92,7 @@ export const series: Series[] = [
     rating: 10,
     status: 'completed',
     seasons: 4,
+    poster: `${TMDB}/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg`,
   },
 ];
 
@@ -132,6 +105,7 @@ export const games: Game[] = [
     rating: 10,
     status: 'playing',
     year: 2025,
+    cover: STEAM(1903340),
   },
   {
     id: 'g2',
@@ -141,6 +115,7 @@ export const games: Game[] = [
     rating: 10,
     status: 'playing',
     year: 2024,
+    cover: STEAM(2379780),
   },
   {
     id: 'g3',
@@ -150,6 +125,7 @@ export const games: Game[] = [
     rating: 10,
     status: 'completed',
     year: 2018,
+    cover: STEAM(1593500),
   },
   {
     id: 'g4',
@@ -159,6 +135,7 @@ export const games: Game[] = [
     rating: 9,
     status: 'completed',
     year: 2022,
+    cover: STEAM(2322010),
   },
   {
     id: 'g5',
@@ -168,6 +145,7 @@ export const games: Game[] = [
     rating: 9,
     status: 'completed',
     year: 2020,
+    cover: STEAM(1091500),
   },
   {
     id: 'g6',
@@ -177,6 +155,7 @@ export const games: Game[] = [
     rating: 8,
     status: 'playing',
     year: 2023,
+    cover: STEAM(730),
   },
   {
     id: 'g7',
@@ -186,6 +165,7 @@ export const games: Game[] = [
     rating: 8,
     status: 'playing',
     year: 2025,
+    cover: STEAM(1808500),
   },
   {
     id: 'g8',
@@ -195,6 +175,7 @@ export const games: Game[] = [
     rating: 8,
     status: 'playing',
     year: 2022,
+    cover: STEAM(1997040),
   },
   {
     id: 'g9',
@@ -204,6 +185,7 @@ export const games: Game[] = [
     rating: 8,
     status: 'playing',
     year: 2023,
+    cover: STEAM(1971870),
   },
   {
     id: 'g10',
@@ -213,5 +195,6 @@ export const games: Game[] = [
     rating: 7,
     status: 'playing',
     year: 2022,
+    cover: STEAM(2357570),
   },
 ];
