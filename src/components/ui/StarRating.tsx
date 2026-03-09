@@ -11,7 +11,7 @@ export function StarRating({ rating, max = 10 }: StarRatingProps) {
       {Array.from({ length: 5 }).map((_, i) => (
         <svg
           key={i}
-          className={`w-3 h-3 ${i < stars ? 'text-white' : 'text-white/15'}`}
+          className={`w-3 h-3 ${i < stars ? 'text-dracula-yellow' : 'text-dracula-line'}`}
           fill="currentColor"
           viewBox="0 0 20 20"
         >

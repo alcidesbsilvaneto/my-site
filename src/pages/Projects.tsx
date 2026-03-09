@@ -4,9 +4,9 @@ import { Badge } from '../components/ui/Badge';
 import { SectionHeading } from '../components/ui/SectionHeading';
 
 const statusConfig = {
-  live: { label: 'Live', className: 'text-emerald-400' },
-  wip: { label: 'WIP', className: 'text-amber-400' },
-  archived: { label: 'Archived', className: 'text-white/30' },
+  live: { label: 'Live', className: 'text-dracula-green' },
+  wip: { label: 'WIP', className: 'text-dracula-orange' },
+  archived: { label: 'Archived', className: 'text-dracula-comment' },
 };
 
 type Filter = 'all' | 'live' | 'wip' | 'archived';
@@ -32,8 +32,8 @@ export function Projects() {
             onClick={() => setFilter(f)}
             className={`px-3 py-1 text-xs font-mono rounded border transition-colors capitalize ${
               filter === f
-                ? 'border-white/30 text-white bg-white/5'
-                : 'border-white/10 text-white/30 hover:text-white/60 hover:border-white/20'
+                ? 'border-dracula-purple/60 text-dracula-purple bg-dracula-purple/10'
+                : 'border-dracula-line/60 text-dracula-comment hover:text-dracula-fg hover:border-dracula-comment'
             }`}
           >
             {f}
@@ -48,24 +48,24 @@ export function Projects() {
           return (
             <article
               key={project.id}
-              className="group p-6 border border-white/8 rounded-lg bg-white/2 hover:bg-white/4 hover:border-white/15 transition-all duration-300"
+              className="group p-6 border border-dracula-line/40 rounded-lg bg-dracula-line/10 hover:bg-dracula-line/20 hover:border-dracula-purple/40 transition-all duration-300"
             >
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-3">
                 <div className="flex items-center gap-3">
-                  <h3 className="text-white font-semibold text-base">{project.title}</h3>
+                  <h3 className="text-dracula-fg font-semibold text-base">{project.title}</h3>
                   <span className={`text-xs font-mono ${status.className}`}>
                     • {status.label}
                   </span>
                 </div>
                 <div className="flex items-center gap-3 shrink-0">
-                  <span className="text-xs font-mono text-white/20">{project.year}</span>
+                  <span className="text-xs font-mono text-dracula-comment/60">{project.year}</span>
                   <div className="flex gap-2">
                     {project.repo && (
                       <a
                         href={project.repo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-white/30 hover:text-white transition-colors"
+                        className="text-dracula-comment/60 hover:text-dracula-cyan transition-colors"
                         aria-label="Repository"
                       >
                         <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -78,7 +78,7 @@ export function Projects() {
                         href={project.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-white/30 hover:text-white transition-colors"
+                        className="text-dracula-comment/60 hover:text-dracula-cyan transition-colors"
                         aria-label="Live site"
                       >
                         <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
@@ -90,7 +90,7 @@ export function Projects() {
                 </div>
               </div>
 
-              <p className="text-white/50 text-sm leading-relaxed mb-4">{project.description}</p>
+              <p className="text-dracula-comment text-sm leading-relaxed mb-4">{project.description}</p>
 
               <div className="flex flex-wrap gap-1.5">
                 {project.tech.map((t) => (
@@ -103,7 +103,7 @@ export function Projects() {
       </div>
 
       {filtered.length === 0 && (
-        <div className="text-center py-16 text-white/20 font-mono text-sm">
+        <div className="text-center py-16 text-dracula-comment/50 font-mono text-sm">
           No projects found.
         </div>
       )}

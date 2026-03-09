@@ -1,8 +1,8 @@
 export function Footer() {
   return (
-    <footer className="border-t border-white/5 mt-24">
+    <footer className="border-t border-dracula-line/40 mt-24">
       <div className="max-w-5xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
-        <span className="font-mono text-xs text-white/20">
+        <span className="font-mono text-xs text-dracula-comment/60">
           © {new Date().getFullYear()} Alcides Bezerra
         </span>
         <div className="flex items-center gap-5">
@@ -10,7 +10,7 @@ export function Footer() {
             href="https://github.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white/20 hover:text-white/60 transition-colors text-xs font-mono"
+            className="text-dracula-comment/60 hover:text-dracula-cyan transition-colors text-xs font-mono"
           >
             GitHub
           </a>
@@ -18,7 +18,7 @@ export function Footer() {
             href="https://linkedin.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white/20 hover:text-white/60 transition-colors text-xs font-mono"
+            className="text-dracula-comment/60 hover:text-dracula-cyan transition-colors text-xs font-mono"
           >
             LinkedIn
           </a>

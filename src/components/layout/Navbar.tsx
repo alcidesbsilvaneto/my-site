@@ -11,13 +11,13 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#0a0a0a]/80 backdrop-blur-md">
+    <header className="fixed top-0 left-0 right-0 z-50 border-b border-dracula-line/40 bg-dracula-bg/90 backdrop-blur-md">
       <nav className="max-w-5xl mx-auto px-6 h-14 flex items-center justify-between">
         <NavLink
           to="/"
-          className="font-mono text-sm text-white/70 hover:text-white transition-colors"
+          className="font-mono text-sm text-dracula-fg/70 hover:text-dracula-fg transition-colors"
         >
-          <span className="text-white/30">~/</span>alcides
+          <span className="text-dracula-purple">~/</span>alcides
         </NavLink>
 
         {/* Desktop */}
@@ -30,8 +30,8 @@ export function Navbar() {
                 className={({ isActive }) =>
                   `text-sm transition-colors ${
                     isActive
-                      ? 'text-white'
-                      : 'text-white/40 hover:text-white/80'
+                      ? 'text-dracula-purple'
+                      : 'text-dracula-comment hover:text-dracula-fg'
                   }`
                 }
               >
@@ -43,7 +43,7 @@ export function Navbar() {
 
         {/* Mobile hamburger */}
         <button
-          className="sm:hidden text-white/50 hover:text-white transition-colors p-1"
+          className="sm:hidden text-dracula-comment hover:text-dracula-fg transition-colors p-1"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
@@ -57,7 +57,7 @@ export function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="sm:hidden border-t border-white/5 bg-[#0a0a0a]">
+        <div className="sm:hidden border-t border-dracula-line/40 bg-dracula-bg">
           <ul className="flex flex-col px-6 py-4 gap-4">
             {links.map(({ to, label }) => (
               <li key={to}>
@@ -67,7 +67,7 @@ export function Navbar() {
                   onClick={() => setOpen(false)}
                   className={({ isActive }) =>
                     `text-sm transition-colors ${
-                      isActive ? 'text-white' : 'text-white/40'
+                      isActive ? 'text-dracula-purple' : 'text-dracula-comment'
                     }`
                   }
                 >

@@ -5,9 +5,9 @@ interface BadgeProps {
 
 export function Badge({ children, variant = 'default' }: BadgeProps) {
   const variants = {
-    default: 'bg-white/10 text-white/80 border border-white/10',
-    outline: 'border border-white/20 text-white/60',
-    muted: 'bg-white/5 text-white/40 border border-white/5',
+    default: 'bg-dracula-line/40 text-dracula-fg/80 border border-dracula-line',
+    outline: 'border border-dracula-cyan/50 text-dracula-cyan',
+    muted: 'bg-dracula-line/20 text-dracula-comment border border-dracula-line/30',
   };
 
   return (
