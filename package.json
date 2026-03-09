@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://alcidesbsilvaneto.github.io/my-site",
+  "homepage": "https://balatro.com.br",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
