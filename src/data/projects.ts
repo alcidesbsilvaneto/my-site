@@ -1,0 +1,50 @@
+import type { Project } from '../types';
+
+export const projects: Project[] = [
+  {
+    id: '1',
+    title: 'API Gateway Service',
+    description: 'A high-performance API gateway built with Node.js and Fastify, featuring rate limiting, JWT authentication, and request proxying for microservices architecture.',
+    tech: ['Node.js', 'Fastify', 'Redis', 'Docker', 'PostgreSQL'],
+    repo: 'https://github.com',
+    status: 'live',
+    year: 2024,
+  },
+  {
+    id: '2',
+    title: 'Real-time Chat App',
+    description: 'Full-stack chat application with rooms, direct messages, and file sharing. Built with WebSockets, React, and Node.js.',
+    tech: ['Node.js', 'Socket.io', 'React', 'MongoDB', 'TypeScript'],
+    url: 'https://example.com',
+    repo: 'https://github.com',
+    status: 'live',
+    year: 2024,
+  },
+  {
+    id: '3',
+    title: 'CLI Task Manager',
+    description: 'A terminal-based task manager with project tracking, time logging, and markdown note support. Fully offline and fast.',
+    tech: ['Node.js', 'Commander.js', 'SQLite', 'Ink'],
+    repo: 'https://github.com',
+    status: 'wip',
+    year: 2025,
+  },
+  {
+    id: '4',
+    title: 'Auth Microservice',
+    description: 'Standalone authentication microservice with OAuth2, magic links, TOTP 2FA, and session management. Drop-in for any Node.js project.',
+    tech: ['Node.js', 'Express', 'Prisma', 'PostgreSQL', 'JWT'],
+    repo: 'https://github.com',
+    status: 'live',
+    year: 2023,
+  },
+  {
+    id: '5',
+    title: 'Dev Portfolio',
+    description: 'This very site. Personal space to showcase projects and interests. Built with React, Tailwind, and a lot of care.',
+    tech: ['React', 'TypeScript', 'TailwindCSS', 'Vite'],
+    repo: 'https://github.com',
+    status: 'wip',
+    year: 2025,
+  },
+];
